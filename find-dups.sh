@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Made by Lucifer
+# Telegram: @LuciferXFighter
 # find-duplicates
 # Problem: duplicate files are silently eating your disk space.
 # This script finds files with identical content (by MD5 hash) under
